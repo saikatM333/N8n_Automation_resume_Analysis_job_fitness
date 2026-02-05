@@ -1,0 +1,8 @@
+streamlit
+requests
+fastapi
+uvicorn
+python-multipart
+google-generativeai
+PyPDF2
+httpx
